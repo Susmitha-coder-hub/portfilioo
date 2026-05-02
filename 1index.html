@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Susmitha Portfolio</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI'; }
+
+body { background:#0f172a; color:white; }
+
+/* Navbar */
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  background:#020617;
+}
+
+nav h2 { color:#38bdf8; }
+
+nav a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+/* Hero */
+.hero {
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1 { font-size:45px; }
+
+.hero span { color:#38bdf8; }
+
+.hero p { margin-top:10px; color:#cbd5f5; }
+
+.btn {
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 20px;
+  background:#38bdf8;
+  color:black;
+  border-radius:5px;
+  text-decoration:none;
+}
+
+/* Sections */
+section { padding:50px; }
+
+h2 { color:#38bdf8; margin-bottom:20px; }
+
+/* Skills */
+.skills span {
+  display:inline-block;
+  background:#1e293b;
+  padding:10px 15px;
+  margin:5px;
+  border-radius:20px;
+}
+
+/* Projects */
+.projects {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.card {
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* Contact */
+.contact a {
+  color:#38bdf8;
+  display:block;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2>Susmitha</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Hi, I'm <span>Susmitha</span></h1>
+  <p>Backend Developer | DSA Enthusiast | System Design Learner</p>
+  <a href="#" class="btn">Download Resume</a>
+</div>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Computer Science undergraduate with strong foundation in Data Structures,
+    Algorithms, and backend development. I have solved 200+ problems on LeetCode
+    and built scalable systems using microservices and event-driven architecture.
+    I am passionate about building efficient and real-world software solutions.
+  </p>
+</section>
+
+<!-- Education -->
+<section>
+  <h2>Education</h2>
+  <p><b>B.Tech CSE</b> – Aditya Engineering College (CGPA: 9.07)</p>
+  <p><b>Diploma in Computer Engineering</b> – Andhra Polytechnic (89.9%)</p>
+</section>
+
+<!-- Skills -->
+<section>
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <span>Java</span>
+    <span>Python</span>
+    <span>C++</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>Express.js</span>
+    <span>MySQL</span>
+    <span>MongoDB</span>
+    <span>PostgreSQL</span>
+    <span>Apache Kafka</span>
+    <span>Docker</span>
+    <span>REST APIs</span>
+    <span>Microservices</span>
+    <span>System Design</span>
+  </div>
+</section>
+
+<!-- Experience -->
+<section>
+  <h2>Experience</h2>
+  <p><b>MERN Stack Developer (Trainee)</b></p>
+  <p>Developed full-stack applications and built REST APIs.</p>
+
+  <br>
+
+  <p><b>Web Developer Intern – Coromandel International Ltd (6 Months)</b></p>
+  <p>Developed responsive web applications using HTML, CSS, and JavaScript.</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Microservices with Apache Kafka</h3>
+      <p>Designed event-driven architecture using Kafka with async communication.</p>
+    </div>
+
+    <div class="card">
+      <h3>Payment Gateway System</h3>
+      <p>Built scalable backend with async processing and secure APIs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Multi-Tenant SaaS Platform</h3>
+      <p>Developed tenant-based system with authentication and RBAC.</p>
+    </div>
+
+    <div class="card">
+      <h3>Job Application Tracker</h3>
+      <p>Full-stack app with filtering and data management features.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Achievements -->
+<section>
+  <h2>Achievements</h2>
+  <p>Solved 200+ problems on LeetCode</p>
+  <p>Strong understanding of DSA and system design concepts</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: Susmithanandigramam.0215@gmail.com</p>
+    <p>Phone: 9493678476</p>
+    <a href="#">https://www.linkedin.com/in/susmitha-nandigramam-a61431300/</a>
+    <a href="#">https://github.com/Susmitha-coder-hub</a>
+    <a href="#">https://leetcode.com/u/SusmithaNandigramam/</a>
+  </div>
+</section>
+
+</body>
+</html>
